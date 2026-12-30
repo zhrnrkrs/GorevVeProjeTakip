@@ -2,6 +2,15 @@
 
 C# ve .NET kullanılarak **Nesne Yönelimli Programlama (OOP)** ilkeleriyle geliştirilmiş konsol tabanlı görev, hata kaydı ve araştırma takip uygulamasıdır.
 
+## Geliştirici Bilgileri
+
+- **Ad Soyad:** Zehranur Karaş
+- **Öğrenci Numarası:** [251109012]
+- **GitHub Kullanıcı Adı:** `zhrnrkrs`
+- **Bölüm:** Yazılım Geliştirme
+- **Seçilen Konu:** Görev ve Proje Takip Uygulaması
+- **Görev Dağılımı:** Bireysel proje 
+
 ## Kullanılan OOP İlkeleri
 
 - **Soyutlama (Abstraction):** `IsKalemi` soyut sınıfı ve `IAranabilir` arayüzü ile ortak yapı tanımlanmıştır.
