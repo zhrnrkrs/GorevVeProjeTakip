@@ -5,7 +5,7 @@ C# ve .NET kullanılarak **Nesne Yönelimli Programlama (OOP)** ilkeleriyle geli
 ## Geliştirici Bilgileri
 
 - **Ad Soyad:** Zehranur Karaş
-- **Öğrenci Numarası:** [251109012]
+- **Öğrenci Numarası:** 251109012
 - **GitHub Kullanıcı Adı:** `zhrnrkrs`
 - **Bölüm:** Yazılım Geliştirme
 - **Seçilen Konu:** Görev ve Proje Takip Uygulaması
