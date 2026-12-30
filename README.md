@@ -11,6 +11,22 @@ C# ve .NET kullanılarak **Nesne Yönelimli Programlama (OOP)** ilkeleriyle geli
 - **Seçilen Konu:** Görev ve Proje Takip Uygulaması
 - **Görev Dağılımı:** Bireysel proje 
 
+## Çalıştırma Adımları
+
+1. Depoyu bilgisayarına klonla veya indir:
+
+```bash
+git clone https://github.com/zhrnrkrs/GorevVeProjeTakip.git
+```
+
+2. `GorevVeProjeTakip.csproj` dosyasını Visual Studio ile aç (veya proje klasöründe komut satırı / terminal aç).
+3. .NET 8 veya üzeri SDK ile uygulamayı çalıştır:
+
+```bash
+dotnet build
+dotnet run
+```
+
 ## Kullanılan OOP İlkeleri
 
 - **Soyutlama (Abstraction):** `IsKalemi` soyut sınıfı ve `IAranabilir` arayüzü ile ortak yapı tanımlanmıştır.
@@ -35,15 +51,6 @@ C# ve .NET kullanılarak **Nesne Yönelimli Programlama (OOP)** ilkeleriyle geli
 - `Servisler/`
   - `Proje.cs`: Çalışan/iş ekleme, atama, tamamlama, arama ve gecikme raporlama işlemlerini yöneten servis sınıfı.
 - `Program.cs`: 7 seçenekli konsol menüsü, örnek başlangıç verileri ve hata yakalama akışı.
-
-## Kurulum ve Çalıştırma
-
-Projeyi derlemek ve çalıştırmak için terminalde proje klasörünün içinde şu komutları kullanabilirsiniz:
-
-```bash
-dotnet build
-dotnet run
-```
 
 ## Uygulama Menüsü
 
