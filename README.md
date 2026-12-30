@@ -54,11 +54,11 @@ dotnet run
 
 ## Uygulama Menüsü
 
-1. Çalışan Ekle
-2. İş Kalemi Ekle (Görev / Hata Kaydı / Araştırma)
-3. Çalışana İş Ata
-4. İşi Tamamla
-5. Tüm Çalışanları ve İşleri Listele
-6. Ara (İş / Çalışan)
-7. Geciken İşleri Raporla
-0. Çıkış
+**1.** Çalışan Ekle
+**2.** İş Kalemi Ekle (Görev / Hata Kaydı / Araştırma)
+**3.** Çalışana İş Ata
+**4.** İşi Tamamla
+**5.** Tüm Çalışanları ve İşleri Listele
+**6.** Ara (İş / Çalışan)
+**7.** Geciken İşleri Raporla
+**0.** Çıkış
